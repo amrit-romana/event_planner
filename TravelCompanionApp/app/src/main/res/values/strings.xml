@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Travel Companion</string>
+    <string name="convert">Convert</string>
+    <string name="result_label">Result</string>
+    <string name="from_label">From</string>
+    <string name="to_label">To</string>
+    <string name="input_hint">Enter value…</string>
+</resources>

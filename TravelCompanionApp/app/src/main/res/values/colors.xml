@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Backgrounds - Clean, professional light theme -->
+    <color name="bg_light">#F8FAFC</color>
+    <color name="bg_surface">#FFFFFF</color>
+    <color name="bg_surface_alt">#F1F5F9</color>
+
+    <!-- Text - High contrast for readability -->
+    <color name="text_primary">#0F172A</color>
+    <color name="text_secondary">#64748B</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+
+    <!-- Primary Brand & Accents -->
+    <color name="primary_brand">#3B82F6</color> <!-- Modern Blue -->
+    <color name="primary_brand_light">#DBEAFE</color>
+
+    <!-- Category-specific accents for modern UI -->
+    <color name="accent_currency">#3B82F6</color> <!-- Blue -->
+    <color name="accent_fuel">#10B981</color>     <!-- Emerald -->
+    <color name="accent_temp">#F59E0B</color>     <!-- Amber -->
+
+    <!-- Helpers -->
+    <color name="error_red">#EF4444</color>
+    <color name="divider_color">#E2E8F0</color>
+
+    <!-- Default Material colors (keeping for theme compatibility) -->
+    <color name="purple_200">#3B82F6</color>
+    <color name="purple_500">#2563EB</color>
+    <color name="purple_700">#1D4ED8</color>
+    <color name="teal_200">#10B981</color>
+    <color name="teal_700">#047857</color>
+</resources>
